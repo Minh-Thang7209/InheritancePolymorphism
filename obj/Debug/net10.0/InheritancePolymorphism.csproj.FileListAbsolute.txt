@@ -1,0 +1,14 @@
+/Users/thang1/InheritancePolymorphism/bin/Debug/net10.0/InheritancePolymorphism
+/Users/thang1/InheritancePolymorphism/bin/Debug/net10.0/InheritancePolymorphism.deps.json
+/Users/thang1/InheritancePolymorphism/bin/Debug/net10.0/InheritancePolymorphism.runtimeconfig.json
+/Users/thang1/InheritancePolymorphism/bin/Debug/net10.0/InheritancePolymorphism.dll
+/Users/thang1/InheritancePolymorphism/bin/Debug/net10.0/InheritancePolymorphism.pdb
+/Users/thang1/InheritancePolymorphism/obj/Debug/net10.0/InheritancePolymorphism.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thang1/InheritancePolymorphism/obj/Debug/net10.0/InheritancePolymorphism.AssemblyInfoInputs.cache
+/Users/thang1/InheritancePolymorphism/obj/Debug/net10.0/InheritancePolymorphism.AssemblyInfo.cs
+/Users/thang1/InheritancePolymorphism/obj/Debug/net10.0/InheritancePolymorphism.csproj.CoreCompileInputs.cache
+/Users/thang1/InheritancePolymorphism/obj/Debug/net10.0/InheritancePolymorphism.dll
+/Users/thang1/InheritancePolymorphism/obj/Debug/net10.0/refint/InheritancePolymorphism.dll
+/Users/thang1/InheritancePolymorphism/obj/Debug/net10.0/InheritancePolymorphism.pdb
+/Users/thang1/InheritancePolymorphism/obj/Debug/net10.0/InheritancePolymorphism.genruntimeconfig.cache
+/Users/thang1/InheritancePolymorphism/obj/Debug/net10.0/ref/InheritancePolymorphism.dll
